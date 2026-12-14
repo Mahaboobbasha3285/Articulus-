@@ -1,0 +1,1 @@
+Capture genuine screenshots on Windows after running both applications. Suggested images: Problem1_InitialGrid.png, Problem1_RasterizedCircle.png, Problem2_SelectedPoints.png, Problem2_BestFitCircle.png. No screenshots are fabricated or included before the applications are run.

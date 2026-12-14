@@ -1,0 +1,5 @@
+The supplied Articulus Canvas framework was retained and extended.
+- Canvas.h / Canvas.cpp retain the supplied Canvas class and GLUT drawing setup.
+- Added the virtual onMouseMotion interface, MotionFunc forwarding callback, and glutMotionFunc registration.
+- The supplied glut.h, glut32.lib, and glut32.dll are included in both independent Win32 projects.
+- Problem-specific behavior is implemented in each project's MyCanvas files.
